@@ -1,0 +1,54 @@
+.movie__list {
+  padding: 2rem;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 80vh;
+}
+
+.list__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.5rem;
+}
+
+.list__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.list__cards .cards {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.list__cards .cards:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.empty__results {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+  .movie__list {
+    padding: 1rem;
+  }
+
+  .list__title {
+    font-size: 1.6rem;
+  }
+
+  .list__cards {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+}

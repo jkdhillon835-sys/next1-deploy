@@ -1,0 +1,27 @@
+/* index.css */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root, .App {
+  min-height: 100%;
+}
+
+/* Theme variables */
+
+
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --accent: #f5c518;
+  --hover: #ffcc00;
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --text: #ffffff;
+  --accent: #f5c518;
+  --hover: #ffcc00;
+}
+
